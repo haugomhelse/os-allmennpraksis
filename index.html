@@ -1,7 +1,600 @@
-<!doctype html><html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Os Allmennpraksis | Sjøfartslege og forskning</title><style>
-:root{--blue:#082866;--deep:#061b48;--light:#eaf0fa;--ink:#152b4b}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 Arial,sans-serif;color:var(--ink)}a{color:var(--blue)}.wrap{width:min(1120px,90%);margin:auto}.bar{background:white;border-bottom:1px solid #dbe3f0;position:sticky;top:0;z-index:5}.nav{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:12px 0;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;letter-spacing:.05em}.brand img{width:54px;height:54px;object-fit:contain}.links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.links a{text-decoration:none;font-size:13px;font-weight:700}.lang-buttons{display:flex;gap:4px;background:#eaf0fa;padding:4px;border-radius:24px}.lang-buttons button{border:0;background:transparent;color:var(--blue);font-weight:800;padding:7px 11px;border-radius:20px;cursor:pointer}.lang-buttons button.active{background:var(--blue);color:white}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(43px,6vw,78px);margin:18px 0}h2{font-size:clamp(33px,4vw,52px);margin:10px 0 22px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero{background:linear-gradient(120deg,#061a47,#0d397d);color:white;padding:80px 0}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}.hero p{font-size:19px;color:#e1eafa}.hero img{width:min(100%,340px);display:block;margin:auto;border-radius:50%;padding:13px;background:white;box-shadow:0 0 0 22px #ffffff15}.btn{display:inline-block;padding:12px 19px;background:white;color:var(--blue);text-decoration:none;font-weight:800;margin:10px 10px 0 0;border-radius:3px}.btn.outline{background:transparent;border:1px solid #9ab5e4;color:white}.section{padding:75px 0}.pale{background:var(--light)}.lead{font-size:19px;max-width:820px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.card{background:white;padding:27px;border:1px solid #d8e2f0}.card h3{color:var(--blue);margin:0 0 8px;font-size:21px}.card p{margin:0 0 14px}.price{font-size:23px;font-weight:800;color:var(--blue)}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px}.notice{background:#f2f5fa;border-left:4px solid var(--blue);padding:18px 22px}.research{background:var(--blue);color:white}.research a{color:#d9e9ff}.research .card{color:var(--ink)}.research .eyebrow{color:#c4d8f4}.profile{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:center;max-width:740px;border:1px solid #ffffff55;padding:22px;margin:35px 0}.profile img{width:100%;height:230px;object-fit:cover;object-position:center 25%}.profile-links,.portfolio{display:flex;gap:12px 19px;flex-wrap:wrap}.pub{display:block;border-top:1px solid #ffffff55;padding:13px 0;text-decoration:none}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gallery img{width:100%;height:390px;object-fit:cover}.gallery figure{margin:0}.gallery figcaption{font-size:13px;color:#52627d}.footer{background:var(--deep);color:#e5edfa;padding:35px 0}.footer a{color:white}.footer p{font-size:13px}.en{display:none}body.english .no{display:none}body.english .en{display:revert}#research .en{display:revert}#research .no{display:none}body.research-norwegian #research .en{display:none}body.research-norwegian #research .no{display:revert}@media(max-width:780px){.hero-grid,.split,.profile,.gallery{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.section{padding:55px 0}.hero{padding:65px 0}.hero img{max-width:220px}.gallery img{height:300px}.profile img{max-width:220px}}
-</style></head><body><header class="bar"><nav class="wrap nav"><a class="brand" href="#home"><img src="Logo%20Os%20Allmennpraksis%202026.png" alt="Os Allmennpraksis logo">LEGE LARS E. A. HAUGOM</a><div class="links"><a href="#services"><span class="no">Tjenester</span><span class="en">Services</span></a><a href="#history"><span class="no">Historie</span><span class="en">History</span></a><a href="#research">Research</a><a href="#photos">Foto</a><div class="lang-buttons"><button id="lang-no" class="active" type="button">NO</button><button id="lang-en" type="button">EN</button></div></div></nav></header>
-<main><section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">OS ALLMENNPRAKSIS · Etablert i 2001</div><div class="no"><h1>Lege Lars E. A. Haugom ved Os Allmennpraksis</h1><p>
+<!doctype html>
+<html lang="no">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Os Allmennpraksis | Sjøfartslege og forskning</title>
+
+<style>
+
+:root {
+  --blue: #082866;
+  --deep: #061b48;
+  --light: #eaf0fa;
+  --ink: #152b4b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.65 Arial, sans-serif;
+  color: var(--ink);
+}
+
+a {
+  color: var(--blue);
+}
+
+.wrap {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+.bar {
+  background: white;
+  border-bottom: 1px solid #dbe3f0;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: .05em;
+}
+
+.brand img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.links {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.links a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lang-buttons {
+  display: flex;
+  gap: 4px;
+  background: #eaf0fa;
+  padding: 4px;
+  border-radius: 24px;
+}
+
+.lang-buttons button {
+  border: 0;
+  background: transparent;
+  color: var(--blue);
+  font-weight: 800;
+  padding: 7px 11px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.lang-buttons button.active {
+  background: var(--blue);
+  color: white;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -.035em;
+}
+
+h1 {
+  font-size: clamp(43px, 6vw, 78px);
+  margin: 18px 0;
+}
+
+h2 {
+  font-size: clamp(33px, 4vw, 52px);
+  margin: 10px 0 22px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.hero {
+  background: linear-gradient(120deg, #061a47, #0d397d);
+  color: white;
+  padding: 80px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #e1eafa;
+}
+
+.hero img {
+  width: min(100%, 340px);
+  display: block;
+  margin: auto;
+  border-radius: 50%;
+  padding: 13px;
+  background: white;
+  box-shadow: 0 0 0 22px #ffffff15;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 19px;
+  background: white;
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 800;
+  margin: 10px 10px 0 0;
+  border-radius: 3px;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #9ab5e4;
+  color: white;
+}
+
+.section {
+  padding: 75px 0;
+}
+
+.pale {
+  background: var(--light);
+}
+
+.lead {
+  font-size: 19px;
+  max-width: 820px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border: 1px solid #d8e2f0;
+}
+
+.card h3 {
+  color: var(--blue);
+  margin: 0 0 8px;
+  font-size: 21px;
+}
+
+.card p {
+  margin: 0 0 14px;
+}
+
+.price {
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+}
+
+.notice {
+  background: #f2f5fa;
+  border-left: 4px solid var(--blue);
+  padding: 18px 22px;
+}
+
+.research {
+  background: var(--blue);
+  color: white;
+}
+
+.research a {
+  color: #d9e9ff;
+}
+
+.research .eyebrow {
+  color: #c4d8f4;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 26px;
+  align-items: center;
+  max-width: 740px;
+  border: 1px solid #ffffff55;
+  padding: 22px;
+  margin: 35px 0;
+}
+
+.profile img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.profile-links,
+.portfolio {
+  display: flex;
+  gap: 12px 19px;
+  flex-wrap: wrap;
+}
+
+.pub {
+  display: block;
+  border-top: 1px solid #ffffff55;
+  padding: 13px 0;
+  text-decoration: none;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery figcaption {
+  font-size: 13px;
+  color: #52627d;
+}
+
+.footer {
+  background: var(--deep);
+  color: #e5edfa;
+  padding: 35px 0;
+}
+
+.footer a {
+  color: white;
+}
+
+.footer p {
+  font-size: 13px;
+}
+
+/* LANGUAGE SWITCHING */
+
+.en {
+  display: none;
+}
+
+body.english .no {
+  display: none;
+}
+
+body.english .en {
+  display: revert;
+}
+
+#research .en {
+  display: block;
+}
+
+#research .no {
+  display: none;
+}
+
+body.research-norwegian #research .en {
+  display: none;
+}
+
+body.research-norwegian #research .no {
+  display: block;
+}
+
+/* PHD TIMELINE */
+
+.phd-intro {
+  max-width: 830px;
+  color: #dce9fa;
+  margin: 24px 0 38px;
+}
+
+.phd-intro h3 {
+  font: normal 27px Georgia, serif;
+  margin: 0 0 12px;
+}
+
+.phd-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 42px 0 34px;
+  position: relative;
+}
+
+.phd-timeline::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 16.5%;
+  right: 16.5%;
+  height: 3px;
+  background: #9bbce7;
+}
+
+.timeline-point {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  border: 5px solid #8cb8ec;
+  margin: 0 auto 18px;
+}
+
+.timeline-period {
+  font: normal 25px Georgia, serif;
+  color: white;
+}
+
+.timeline-caption {
+  font-size: 13px;
+  color: #dbe8fb;
+  margin-top: 7px;
+  min-height: 45px;
+}
+
+.timeline-tag {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .15em;
+  color: #b4cef0;
+  margin-top: 8px;
+}
+
+/* PHD STUDY CARDS */
+
+.phd-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 25px 0 28px;
+}
+
+.phd-card {
+  background: white;
+  color: var(--ink);
+  padding: 27px;
+  border-top: 5px solid #8cb8ec;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.phd-number {
+  font: normal 47px Georgia, serif;
+  color: #89a7d0;
+  line-height: 1;
+}
+
+.phd-period {
+  font-size: 11px;
+  letter-spacing: .12em;
+  font-weight: bold;
+  color: #5879a4;
+  margin: 12px 0 19px;
+}
+
+.phd-card h3 {
+  font: normal 25px/1.2 Georgia, serif;
+  color: var(--blue);
+  margin: 0 0 12px;
+}
+
+.phd-card h4 {
+  font-size: 15px;
+  line-height: 1.4;
+  color: #315782;
+  margin: 0 0 16px;
+}
+
+.phd-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #475a73;
+  margin: 0 0 13px;
+}
+
+.phd-card a {
+  color: var(--blue);
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.phd-status {
+  color: #607793;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+/* MOBILE */
+
+@media (max-width: 780px) {
+
+  .hero-grid,
+  .split,
+  .profile,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .grid,
+  .phd-timeline,
+  .phd-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .phd-timeline::before {
+    display: none;
+  }
+
+  .phd-timeline {
+    gap: 25px;
+  }
+
+  .timeline-caption {
+    min-height: 0;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero img {
+    max-width: 220px;
+  }
+
+  .gallery img {
+    height: 300px;
+  }
+
+  .profile img {
+    max-width: 220px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="bar">
+
+<nav class="wrap nav">
+
+<a class="brand" href="#home">
+
+<img
+src="Logo%20Os%20Allmennpraksis%202026.png"
+alt="Os Allmennpraksis logo">
+
+LEGE LARS E. A. HAUGOM
+
+</a>
+
+<div class="links">
+
+<a href="#services">
+<span class="no">Tjenester</span>
+<span class="en">Services</span>
+</a>
+
+<a href="#history">
+<span class="no">Historie</span>
+<span class="en">History</span>
+</a>
+
+<a href="#research">Research</a>
+
+<a href="#photos">Foto</a>
+
+<div class="lang-buttons">
+<button id="lang-no" class="active" type="button">NO</button>
+<button id="lang-en" type="button">EN</button>
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<!-- HOMEPAGE -->
+
+<main>
+
+<section class="hero" id="home">
+
+<div class="wrap hero-grid">
+
+<div>
+
+<div class="eyebrow">
+OS ALLMENNPRAKSIS · Etablert i 2001
+</div>
+
+<div class="no">
+
+<h1>
+Lege Lars E. A. Haugom ved Os Allmennpraksis
+</h1>
+
+<p>
 Os Allmennpraksis i Brugata 36, 5200 Os.
 Informasjon om allmennpraksis, helseattester
 for sjøfolk og offshore, og forskning på
@@ -15,18 +608,988 @@ Ring oss på tlf:
 56 57 01 20
 </a>
 </strong>
-</p><a class="btn" href="#services">Se tjenester ↓</a><a class="btn outline" href="https://sites.google.com/view/osall/home" target="_blank" rel="noopener">Bestill time ↗</a></div><div class="en"><h1>Dr Lars E. A. Haugom at Os Allmennpraksis</h1><p>General practice in Os, seafarer and offshore medical certificates, and research into Norwegian primary care.</p><a class="btn" href="#services">Explore services ↓</a><a class="btn outline" href="https://sites.google.com/view/osall/home" target="_blank" rel="noopener">Book an appointment ↗</a></div></div><img src="Logo%20Os%20Allmennpraksis%202026.png" alt="Os Allmennpraksis emblem"></div></section>
-<section class="section pale" id="services"><div class="wrap"><div class="eyebrow"><span class="no">Helse og attester</span><span class="en">Healthcare and certificates</span></div><h2 class="no">Fra fastlegekontor til helseattest</h2><h2 class="en">General practice and medical certification</h2><p class="lead no">Allmennmedisinske tjenester og helseundersøkelser hos sjømanns- og petroleumslege. </p><p class="lead en">General practice and medical examinations by seafarer and petroleum doctors.</p><div class="grid"><div class="card"><h3><span class="no">Allmennpraksis</span><span class="en">General practice</span></h3><p class="no">Allmennmedisinsk vurdering, oppfølging og kontinuitet.</p><p class="en">Clinical assessment, follow-up and continuity of care.</p></div><div class="card"><h3><span class="no">Sjømannsattest inkl. los</span><span class="en">Seafarer medical incl. pilots</span></h3><p class="price">2 700 kr</p><a href="https://drive.google.com/drive/folders/1PpN-rh34A6jPXCuxAsQEqeaRsrtVABOq?usp=sharing">Egenerklæring / Declaration ↗</a></div><div class="card"><h3><span class="no">Offshore-helseattest</span><span class="en">Offshore medical</span></h3><p class="price">2 700 kr</p><a href="https://drive.google.com/drive/folders/1sgbXPl-9aI0LDGOwLzpnCiJws0bIcnNi?usp=sharing">Egenerklæring / Declaration ↗</a></div><div class="card"><h3><span class="no">Førerkortattest</span><span class="en">Driving licence medical</span></h3><p class="price">800 kr</p><a href="https://drive.google.com/drive/folders/16CYipzMDq0BEFoeoPAVM9ITC-3DzQ3tf?usp=sharing">Egenerklæring ↗</a></div><div class="card"><h3>TT-kort</h3><p class="price">450 kr</p><a href="https://www.vestlandfylke.no/Kollektivogtransport/tt-kort/sok-tt-kort---hordaland/">Søknad / Application ↗</a></div><div class="card"><h3><span class="no">Timebestilling</span><span class="en">Booking</span></h3><p class="no">Prisene er oppdaterte etter oppgitt prisliste.</p><p class="en">Prices reflect the latest provided fee list.</p><a href="https://sites.google.com/view/osall/home">Bestill time / Book ↗</a></div></div></div></section>
-<section class="section"><div class="wrap split"><div><h2 class="no">Før du møter</h2><h2 class="en">Before your appointment</h2><ul class="no"><li>Ta med gyldig legitimasjon.</li><li>Ta med briller, og ta ut kontaktlinser før synsundersøkelsen.</li><li>Audiometri før sjømanns- og offshore-attest.</li><li>Fyll ut egenerklæringen, men signer først i legens påsyn.</li><li>Ta med tidligere helseerklæring og relevante legeopplysninger.</li></ul><ul class="en"><li>Bring valid photo ID.</li><li>Bring glasses; remove contact lenses before uncorrected vision testing.</li><li>Complete audiometry before seafarer and offshore examinations.</li><li>Complete the declaration but sign in the doctor's presence.</li><li>Bring previous certificates and relevant medical documentation.</li></ul></div><div class="notice"><h3><span class="no">Her finner du oss</span><span class="en">Find us</span></h3><p>Os Allmennpraksis<br>Brugata 36, 5200 Os</p><p class="no">Parkering for forflytningshemmede ved inngangen. Annen parkering ved Os rådhus eller Giskavollen.</p><p class="en">Accessible parking at the entrance. Other parking at Os town hall or Giskavollen.</p><a href="https://www.haular.net/attester">Attestinformasjon ↗</a><br><a href="https://www.sdir.no/sjofolk/sjofolks-helse/sjofolks-helse/sjofolks-helse/">Sjøfartsdirektoratet ↗</a></div></div></section>
-<section class="section pale" id="history"><div class="wrap split"><div><div class="eyebrow">2001–2026</div><h2 class="no">25 år med Os Allmennpraksis</h2><h2 class="en">25 years of Os Allmennpraksis</h2></div><div class="no"><p>Os Allmennpraksis vart etablert i 2001, same året som fastlegeordninga blei innført i Noreg. I 25 år har legekontoret vore ein del av helsetilbodet i Os og Bjørnafjorden, med kontinuitet, nærleik og fagleg kvalitet som viktige verdiar.</p><p>Frå eit mindre legefellesskap har praksisen vakse til eit moderne legesenter i Brugata på Osøyro. I dag arbeider seks fastlegar, ein turnuslege og fire erfarne legesekretærar her.</p><p>Gjennom generasjonar har kontoret følgt familiar i små og store hendingar i livet. <strong>Gratulerer med 25-årsjubileet!</strong></p></div><div class="en"><p>Founded in 2001, the year Norway introduced its regular GP scheme, Os Allmennpraksis has served Os and Bjørnafjorden for 25 years, emphasising continuity, accessibility and professional quality.</p><p>From a small group practice, it has grown into a modern medical centre in Brugata, Osøyro, with six GPs, one junior doctor and four experienced medical secretaries.</p><p>For generations, the practice has supported local families through life's everyday needs and important moments. <strong>Celebrating 25 years!</strong></p></div></div></section>
-<section class="section research" id="research"><div class="wrap"><div class="eyebrow">PhD research · University of Bergen</div><div class="lang-buttons" style="display:inline-flex;margin:15px 0;background:white"><button id="research-en" class="active" type="button">English</button><button id="research-no" type="button">Norsk</button></div><div class="en"><h2>When healthcare moves online, what changes?</h2><p class="lead">My PhD research investigates urinary tract infections, antibiotic treatment and remote versus in-person consultations in Norwegian primary care, using nationwide registry data.</p></div><div class="no"><h2>Når legekonsultasjonen blir digital, hva endrer seg?</h2><p class="lead">Doktorgradsprosjektet undersøker urinveisinfeksjoner, antibiotikabehandling og digitale versus fysiske konsultasjoner i norsk primærhelsetjeneste.</p></div><div class="grid"><div class="card"><h3>01 · 2006–2015</h3><p class="en">Trends in consultations and antibiotic treatment before the pandemic.</p><p class="no">Utvikling i konsultasjoner og antibiotikabehandling før pandemien.</p></div><div class="card"><h3>02 · Remote vs in-person</h3><p class="en">Antibiotic dispensing and repeat contacts after acute cystitis consultations.</p><p class="no">Antibiotikautlevering og nye kontakter etter konsultasjoner for blærekatarr.</p></div><div class="card"><h3>03 · Clinical outcomes</h3><p class="en">No evidence of increased subsequent pyelonephritis risk after adjustment; uncertainty remained for hospital admission among patients developing pyelonephritis.</p><p class="no">Ingen holdepunkter for økt risiko for påfølgende nyrebekkenbetennelse etter justering; usikkerhet om innleggelse blant dem som utviklet nyrebekkenbetennelse.</p></div></div><p style="font-size:13px" class="en">Observational findings do not establish causation. Study III findings reflect the revised thesis manuscript.</p><p style="font-size:13px" class="no">Observasjonsfunnene dokumenterer ikke årsakssammenhenger. Studie III bygger på revidert avhandlingsmanuskript.</p><div class="profile"><img src="unnamed22.jpg" alt="Black-and-white portrait in a medical consultation room"><div><h3 style="font-size:24px;margin:0">Lars Emil Aga Haugom</h3><p class="en">Physician and PhD candidate · University of Bergen</p><p class="no">Lege og ph.d.-kandidat · Universitetet i Bergen</p><div class="profile-links"><a href="https://www.researchgate.net/profile/Lars-Haugom" target="_blank" rel="noopener">ResearchGate ↗</a><a href="https://www.linkedin.com/in/lars-emil-aga-haugom-12350b45/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://orcid.org/0000-0001-7609-1082" target="_blank" rel="noopener">ORCID ↗</a></div></div></div><a class="pub" href="https://doi.org/10.1186/s12875-021-01470-4">↗ Study I · Consultations and antibiotic treatment for urinary tract infections in Norwegian primary care 2006–2015</a><a class="pub" href="https://doi.org/10.3399/bjgpo.2025.0009">↗ Study II · Remote versus in-person consultations for acute cystitis</a></div></section>
-<section class="section" id="photos"><div class="wrap"><div class="eyebrow">Photography · @dr.haugom</div><h2 class="no">Et annet blikk på verden</h2><h2 class="en">Another way of seeing</h2><p class="lead no">Ved siden av medisinen og forskningen fotograferer jeg natur, lys og øyeblikk.</p><p class="lead en">Alongside medicine and research, I photograph landscapes, light and moments.</p><div class="gallery"><figure><img src="Globen_Stolmen_2019_upscaled_3650px.jpg" alt="Skulptur mot solnedgang ved Stolmen"><figcaption>Globen · Stolmen · 2019</figcaption></figure><figure><img src="M%C3%A5ne%20resized.jpg" alt="Månen mot mørk himmel"><figcaption>The Moon / Månen</figcaption></figure></div><p><a href="https://www.instagram.com/dr.haugom/">Instagram @dr.haugom ↗</a></p><strong class="no">Flere foto- og videoporteføljer</strong><strong class="en">More photo and video portfolios</strong><div class="portfolio"><a href="https://www.shutterstock.com/g/HauLar">Shutterstock ↗</a><a href="https://www.istockphoto.com/portfolio/haular?assettype=image">Getty Images / iStock ↗</a><a href="https://stock.adobe.com/no/contributor/211051070/HauLar">Adobe Stock ↗</a><a href="https://www.pond5.com/artist/haular?utm_source=sailthru&amp;utm_medium=email&amp;utm_campaign=curators_review">Pond5 ↗</a><a href="https://www.alamy.com/portfolio/haular">Alamy ↗</a><a href="https://www.dreamstime.com/haugomhelse-more-popular-photos">Dreamstime ↗</a><a href="https://videohive.net/user/haugomhelse/portfolio">VideoHive ↗</a><a href="https://vimeo.com/user171564159">Vimeo ↗</a></div></div></section></main><footer class="footer"><div class="wrap"><strong>Os Allmennpraksis</strong><p>Brugata 36 · 5200 Os · <a href="https://sites.google.com/view/osall/home">Timebestilling / Booking</a> · <a href="https://www.haular.net/attester">Attester</a></p><p>Lars Emil Aga Haugom · <a href="https://www.haular.net/phd-project">Research</a> · <a href="https://www.instagram.com/dr.haugom/">Photography</a></p></div></footer><script>(function(){const n=document.getElementById('lang-no'),e=document.getElementById('lang-en'),rn=document.getElementById('research-no'),re=document.getElementById('research-en');function set(a,b,flag,cl){document.body.classList.toggle(cl,flag);a.classList.toggle('active',!flag);b.classList.toggle('active',flag);a.setAttribute('aria-pressed',String(!flag));b.setAttribute('aria-pressed',String(flag))}n.addEventListener('click',()=>{set(n,e,false,'english');document.documentElement.lang='no'});e.addEventListener('click',()=>{set(n,e,true,'english');document.documentElement.lang='en'});re.addEventListener('click',()=>set(re,rn,false,'research-norwegian'));rn.addEventListener('click',()=>set(re,rn,true,'research-norwegian'));set(n,e,false,'english');set(re,rn,false,'research-norwegian')})();</script><script>
-document.querySelectorAll('a[href]').forEach(function(link) {
-    const href = link.getAttribute('href');
+</p>
 
-    if (href && /^https?:\/\//i.test(href)) {
-        link.setAttribute('target', '_blank');
-        link.setAttribute('rel', 'noopener noreferrer');
-    }
+<a class="btn" href="#services">
+Se tjenester ↓
+</a>
+
+<a class="btn outline"
+href="https://sites.google.com/view/osall/home">
+Bestill time ↗
+</a>
+
+</div>
+
+<div class="en">
+
+<h1>
+Dr Lars E. A. Haugom at Os Allmennpraksis
+</h1>
+
+<p>
+General practice in Os, seafarer and offshore
+medical certificates, and research into
+Norwegian primary care.
+</p>
+
+<a class="btn" href="#services">
+Explore services ↓
+</a>
+
+<a class="btn outline"
+href="https://sites.google.com/view/osall/home">
+Book an appointment ↗
+</a>
+
+</div>
+
+</div>
+
+<img
+src="Logo%20Os%20Allmennpraksis%202026.png"
+alt="Os Allmennpraksis emblem">
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section pale" id="services">
+
+<div class="wrap">
+
+<div class="eyebrow">
+<span class="no">Helse og attester</span>
+<span class="en">Healthcare and certificates</span>
+</div>
+
+<h2 class="no">
+Fra fastlegekontor til helseattest
+</h2>
+
+<h2 class="en">
+General practice and medical certification
+</h2>
+
+<p class="lead no">
+Allmennmedisinske tjenester og helseundersøkelser
+hos sjømanns- og petroleumslege.
+</p>
+
+<p class="lead en">
+General practice and medical examinations
+by seafarer and petroleum doctors.
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>
+<span class="no">Allmennpraksis</span>
+<span class="en">General practice</span>
+</h3>
+
+<p class="no">
+Allmennmedisinsk vurdering, oppfølging og kontinuitet.
+</p>
+
+<p class="en">
+Clinical assessment, follow-up and continuity of care.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+<span class="no">Sjømannsattest inkl. los</span>
+<span class="en">Seafarer medical incl. pilots</span>
+</h3>
+
+<p class="price">2 700 kr</p>
+
+<a href="https://drive.google.com/drive/folders/1PpN-rh34A6jPXCuxAsQEqeaRsrtVABOq?usp=sharing">
+Egenerklæring / Declaration ↗
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+<span class="no">Offshore-helseattest</span>
+<span class="en">Offshore medical</span>
+</h3>
+
+<p class="price">2 700 kr</p>
+
+<a href="https://drive.google.com/drive/folders/1sgbXPl-9aI0LDGOwLzpnCiJws0bIcnNi?usp=sharing">
+Egenerklæring / Declaration ↗
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+<span class="no">Førerkortattest</span>
+<span class="en">Driving licence medical</span>
+</h3>
+
+<p class="price">800 kr</p>
+
+<a href="https://drive.google.com/drive/folders/16CYipzMDq0BEFoeoPAVM9ITC-3DzQ3tf?usp=sharing">
+Egenerklæring ↗
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>TT-kort</h3>
+
+<p class="price">450 kr</p>
+
+<a href="https://www.vestlandfylke.no/Kollektivogtransport/tt-kort/sok-tt-kort---hordaland/">
+Søknad / Application ↗
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+<span class="no">Timebestilling</span>
+<span class="en">Booking</span>
+</h3>
+
+<p class="no">
+Prisene er oppdaterte etter oppgitt prisliste.
+</p>
+
+<p class="en">
+Prices reflect the latest provided fee list.
+</p>
+
+<a href="https://sites.google.com/view/osall/home">
+Bestill time / Book ↗
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRACTICAL INFORMATION -->
+
+<section class="section">
+
+<div class="wrap split">
+
+<div>
+
+<h2 class="no">Før du møter</h2>
+<h2 class="en">Before your appointment</h2>
+
+<ul class="no">
+<li>Ta med gyldig legitimasjon.</li>
+<li>Ta med briller, og ta ut kontaktlinser før synsundersøkelsen.</li>
+<li>Audiometri før sjømanns- og offshore-attest.</li>
+<li>Fyll ut egenerklæringen, men signer først i legens påsyn.</li>
+<li>Ta med tidligere helseerklæring og relevante legeopplysninger.</li>
+</ul>
+
+<ul class="en">
+<li>Bring valid photo ID.</li>
+<li>Bring glasses; remove contact lenses before uncorrected vision testing.</li>
+<li>Complete audiometry before seafarer and offshore examinations.</li>
+<li>Complete the declaration but sign in the doctor's presence.</li>
+<li>Bring previous certificates and relevant medical documentation.</li>
+</ul>
+
+</div>
+
+<div class="notice">
+
+<h3>
+<span class="no">Her finner du oss</span>
+<span class="en">Find us</span>
+</h3>
+
+<p>
+Os Allmennpraksis<br>
+Brugata 36, 5200 Os
+</p>
+
+<p class="no">
+Parkering for forflytningshemmede ved inngangen.
+Annen parkering ved Os rådhus eller Giskavollen.
+</p>
+
+<p class="en">
+Accessible parking at the entrance.
+Other parking at Os town hall or Giskavollen.
+</p>
+
+<a href="https://www.haular.net/attester">
+Attestinformasjon ↗
+</a>
+
+<br>
+
+<a href="https://www.sdir.no/sjofolk/sjofolks-helse/sjofolks-helse/sjofolks-helse/">
+Sjøfartsdirektoratet ↗
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- HISTORY -->
+
+<section class="section pale" id="history">
+
+<div class="wrap split">
+
+<div>
+
+<div class="eyebrow">
+2001–2026
+</div>
+
+<h2 class="no">
+25 år med Os Allmennpraksis
+</h2>
+
+<h2 class="en">
+25 years of Os Allmennpraksis
+</h2>
+
+</div>
+
+<div class="no">
+
+<p>
+Os Allmennpraksis vart etablert i 2001,
+same året som fastlegeordninga blei innført i Noreg.
+I 25 år har legekontoret vore ein del av helsetilbodet
+i Os og Bjørnafjorden, med kontinuitet, nærleik
+og fagleg kvalitet som viktige verdiar.
+</p>
+
+<p>
+Frå eit mindre legefellesskap har praksisen vakse
+til eit moderne legesenter i Brugata på Osøyro.
+I dag arbeider seks fastlegar, ein turnuslege
+og fire erfarne legesekretærar her.
+</p>
+
+<p>
+Gjennom generasjonar har kontoret følgt familiar
+i små og store hendingar i livet.
+<strong>Gratulerer med 25-årsjubileet!</strong>
+</p>
+
+</div>
+
+<div class="en">
+
+<p>
+Founded in 2001, the year Norway introduced
+its regular GP scheme, Os Allmennpraksis
+has served Os and Bjørnafjorden for 25 years,
+emphasising continuity, accessibility and
+professional quality.
+</p>
+
+<p>
+From a small group practice, it has grown into
+a modern medical centre in Brugata, Osøyro,
+with six GPs, one junior doctor and four
+experienced medical secretaries.
+</p>
+
+<p>
+For generations, the practice has supported
+local families through life's everyday needs
+and important moments.
+<strong>Celebrating 25 years!</strong>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PHD RESEARCH -->
+
+<section class="section research" id="research">
+
+<div class="wrap">
+
+<div class="eyebrow">
+PhD research · University of Bergen
+</div>
+
+<div class="lang-buttons"
+style="display:inline-flex;margin:15px 0;background:white">
+
+<button id="research-en" class="active" type="button">
+English
+</button>
+
+<button id="research-no" type="button">
+Norsk
+</button>
+
+</div>
+
+
+<div class="en">
+
+<h2>
+When healthcare moves online, what changes?
+</h2>
+
+<p class="lead">
+My PhD research investigates urinary tract infections,
+antibiotic treatment and remote versus in-person
+consultations in Norwegian primary care,
+using nationwide registry data.
+</p>
+
+</div>
+
+
+<div class="no">
+
+<h2>
+Når legekonsultasjonen blir digital, hva endrer seg?
+</h2>
+
+<p class="lead">
+Doktorgradsprosjektet undersøker urinveisinfeksjoner,
+antibiotikabehandling og digitale versus fysiske
+konsultasjoner i norsk primærhelsetjeneste.
+</p>
+
+</div>
+
+
+<!-- RESEARCH INTRODUCTION -->
+
+<div class="phd-intro en">
+
+<h3>
+Three studies. One evolving healthcare landscape.
+</h3>
+
+<p>
+From trends before the pandemic to the rapid expansion
+of remote consultations, the studies examine antibiotic
+treatment, healthcare use and patient safety.
+</p>
+
+</div>
+
+<div class="phd-intro no">
+
+<h3>
+Tre studier. En helsetjeneste i endring.
+</h3>
+
+<p>
+Fra utviklingen før pandemien til den raske økningen
+i digitale konsultasjoner undersøker studiene
+antibiotikabehandling, helsetjenestebruk
+og pasientsikkerhet.
+</p>
+
+</div>
+
+
+<!-- TIMELINE -->
+
+<div class="phd-timeline" aria-label="Research timeline">
+
+<div class="timeline-point">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-period">
+2006–2015
+</div>
+
+<div class="timeline-caption en">
+Before the pandemic
+</div>
+
+<div class="timeline-caption no">
+Før pandemien
+</div>
+
+<div class="timeline-tag">
+STUDY 01
+</div>
+
+</div>
+
+
+<div class="timeline-point">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-period">
+COVID-19
+</div>
+
+<div class="timeline-caption en">
+Remote consultations expand
+</div>
+
+<div class="timeline-caption no">
+Økt bruk av digitale konsultasjoner
+</div>
+
+<div class="timeline-tag">
+STUDY 02
+</div>
+
+</div>
+
+
+<div class="timeline-point">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-period">
+COVID-19 →
+</div>
+
+<div class="timeline-caption en">
+Subsequent clinical outcomes
+</div>
+
+<div class="timeline-caption no">
+Påfølgende kliniske utfall
+</div>
+
+<div class="timeline-tag">
+STUDY 03
+</div>
+
+</div>
+
+</div>
+
+
+<!-- THREE STUDY CARDS -->
+
+<div class="phd-cards">
+
+
+<!-- STUDY 01 -->
+
+<article class="phd-card">
+
+<div class="phd-number">01</div>
+
+<div class="phd-period">2006–2015</div>
+
+<div class="en">
+
+<h3>Before the pandemic</h3>
+
+<h4>
+Consultations and antibiotic treatment
+for urinary tract infections
+</h4>
+
+<p>
+Examines how consultations and antibiotic treatment
+for urinary tract infections changed in Norwegian
+primary care over ten years.
+</p>
+
+<p>
+Provides a historical perspective on healthcare use
+and prescribing before remote consultations became widespread.
+</p>
+
+</div>
+
+<div class="no">
+
+<h3>Før pandemien</h3>
+
+<h4>
+Konsultasjoner og antibiotikabehandling
+ved urinveisinfeksjoner
+</h4>
+
+<p>
+Undersøker hvordan konsultasjoner og antibiotikabehandling
+ved urinveisinfeksjoner utviklet seg i norsk
+primærhelsetjeneste gjennom ti år.
+</p>
+
+<p>
+Gir et historisk perspektiv på helsetjenestebruk
+og forskrivning før digitale konsultasjoner ble utbredt.
+</p>
+
+</div>
+
+<a href="https://doi.org/10.1186/s12875-021-01470-4">
+Read publication ↗
+</a>
+
+</article>
+
+
+<!-- STUDY 02 -->
+
+<article class="phd-card">
+
+<div class="phd-number">02</div>
+
+<div class="phd-period">COVID-19</div>
+
+<div class="en">
+
+<h3>The digital shift</h3>
+
+<h4>
+Remote versus in-person consultations
+for acute cystitis
+</h4>
+
+<p>
+Compares antibiotic dispensing and repeat contacts
+after remote and in-person consultations for acute cystitis.
+</p>
+
+<p>
+Explores how the expansion of remote care was associated
+with treatment patterns and subsequent healthcare use.
+</p>
+
+</div>
+
+<div class="no">
+
+<h3>Den digitale omstillingen</h3>
+
+<h4>
+Digitale versus fysiske konsultasjoner
+ved akutt blærekatarr
+</h4>
+
+<p>
+Sammenligner antibiotikautlevering og nye kontakter
+etter digitale og fysiske konsultasjoner
+for akutt blærekatarr.
+</p>
+
+<p>
+Belyser hvordan økt bruk av digitale konsultasjoner
+var forbundet med behandling og videre bruk
+av helsetjenester.
+</p>
+
+</div>
+
+<a href="https://doi.org/10.3399/bjgpo.2025.0009">
+Read publication ↗
+</a>
+
+</article>
+
+
+<!-- STUDY 03 -->
+
+<article class="phd-card">
+
+<div class="phd-number">03</div>
+
+<div class="phd-period">
+COVID-19 + FOLLOW-UP
+</div>
+
+<div class="en">
+
+<h3>Patient safety</h3>
+
+<h4>
+Pyelonephritis and hospital admission
+following cystitis
+</h4>
+
+<p>
+Examines subsequent pyelonephritis following remote-only
+versus in-person-only cystitis episodes, and hospital
+admission among patients developing pyelonephritis.
+</p>
+
+<p>
+Adjusted analyses showed no evidence of increased
+pyelonephritis risk. For hospital admission,
+the estimate was attenuated after adjustment,
+but a clinically meaningful difference could not be excluded.
+</p>
+
+</div>
+
+<div class="no">
+
+<h3>Pasientsikkerhet</h3>
+
+<h4>
+Nyrebekkenbetennelse og sykehusinnleggelse
+etter blærekatarr
+</h4>
+
+<p>
+Undersøker påfølgende nyrebekkenbetennelse
+etter episoder med kun digitale versus kun fysiske
+konsultasjoner, samt innleggelse blant dem
+som utviklet nyrebekkenbetennelse.
+</p>
+
+<p>
+Justerte analyser ga ikke holdepunkter for økt risiko
+for nyrebekkenbetennelse. For innleggelse ble estimatet
+svekket etter justering, men en klinisk relevant forskjell
+kunne ikke utelukkes.
+</p>
+
+</div>
+
+<div class="phd-status en">
+Revised research manuscript
+</div>
+
+<div class="phd-status no">
+Revidert forskningsmanuskript
+</div>
+
+</article>
+
+</div>
+
+
+<!-- RESEARCH DISCLAIMER -->
+
+<p style="font-size:13px" class="en">
+Observational findings do not establish causation.
+Study III findings reflect the revised thesis manuscript.
+</p>
+
+<p style="font-size:13px" class="no">
+Observasjonsfunnene dokumenterer ikke årsakssammenhenger.
+Studie III bygger på revidert avhandlingsmanuskript.
+</p>
+
+
+<!-- RESEARCH PROFILE -->
+
+<div class="profile">
+
+<img
+src="unnamed22.jpg"
+alt="Black-and-white portrait in a medical consultation room">
+
+<div>
+
+<h3 style="font-size:24px;margin:0">
+Lars Emil Aga Haugom
+</h3>
+
+<p class="en">
+Physician and PhD candidate · University of Bergen
+</p>
+
+<p class="no">
+Lege og ph.d.-kandidat · Universitetet i Bergen
+</p>
+
+<div class="profile-links">
+
+<a href="https://www.researchgate.net/profile/Lars-Haugom">
+ResearchGate ↗
+</a>
+
+<a href="https://www.linkedin.com/in/lars-emil-aga-haugom-12350b45/">
+LinkedIn ↗
+</a>
+
+<a href="https://orcid.org/0000-0001-7609-1082">
+ORCID ↗
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- PUBLICATIONS -->
+
+<a class="pub"
+href="https://doi.org/10.1186/s12875-021-01470-4">
+↗ Study I · Consultations and antibiotic treatment
+for urinary tract infections in Norwegian primary care 2006–2015
+</a>
+
+<a class="pub"
+href="https://doi.org/10.3399/bjgpo.2025.0009">
+↗ Study II · Remote versus in-person consultations
+for acute cystitis
+</a>
+
+</div>
+
+</section>
+
+
+<!-- PHOTOGRAPHY -->
+
+<section class="section" id="photos">
+
+<div class="wrap">
+
+<div class="eyebrow">
+Photography · @dr.haugom
+</div>
+
+<h2 class="no">
+Et annet blikk på verden
+</h2>
+
+<h2 class="en">
+Another way of seeing
+</h2>
+
+<p class="lead no">
+Ved siden av medisinen og forskningen fotograferer
+jeg natur, lys og øyeblikk.
+</p>
+
+<p class="lead en">
+Alongside medicine and research, I photograph
+landscapes, light and moments.
+</p>
+
+<div class="gallery">
+
+<figure>
+
+<img
+src="Globen_Stolmen_2019_upscaled_3650px.jpg"
+alt="Skulptur mot solnedgang ved Stolmen">
+
+<figcaption>
+Globen · Stolmen · 2019
+</figcaption>
+
+</figure>
+
+
+<figure>
+
+<img
+src="M%C3%A5ne%20resized.jpg"
+alt="Månen mot mørk himmel">
+
+<figcaption>
+The Moon / Månen
+</figcaption>
+
+</figure>
+
+</div>
+
+
+<p>
+<a href="https://www.instagram.com/dr.haugom/">
+Instagram @dr.haugom ↗
+</a>
+</p>
+
+
+<strong class="no">
+Flere foto- og videoporteføljer
+</strong>
+
+<strong class="en">
+More photo and video portfolios
+</strong>
+
+
+<div class="portfolio">
+
+<a href="https://www.shutterstock.com/g/HauLar">
+Shutterstock ↗
+</a>
+
+<a href="https://www.istockphoto.com/portfolio/haular?assettype=image">
+Getty Images / iStock ↗
+</a>
+
+<a href="https://stock.adobe.com/no/contributor/211051070/HauLar">
+Adobe Stock ↗
+</a>
+
+<a href="https://www.pond5.com/artist/haular?utm_source=sailthru&amp;utm_medium=email&amp;utm_campaign=curators_review">
+Pond5 ↗
+</a>
+
+<a href="https://www.alamy.com/portfolio/haular">
+Alamy ↗
+</a>
+
+<a href="https://www.dreamstime.com/haugomhelse-more-popular-photos">
+Dreamstime ↗
+</a>
+
+<a href="https://videohive.net/user/haugomhelse/portfolio">
+VideoHive ↗
+</a>
+
+<a href="https://vimeo.com/user171564159">
+Vimeo ↗
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="wrap">
+
+<strong>
+Lege Lars E. A. Haugom · Os Allmennpraksis
+</strong>
+
+<p>
+Brugata 36 · 5200 Os ·
+<a href="tel:+4756570120">56 57 01 20</a> ·
+<a href="https://sites.google.com/view/osall/home">
+Timebestilling / Booking
+</a>
+</p>
+
+<p>
+<a href="https://www.haular.net/phd-project">
+Research
+</a>
+·
+<a href="https://www.instagram.com/dr.haugom/">
+Photography
+</a>
+</p>
+
+</div>
+
+</footer>
+
+
+<!-- LANGUAGE SWITCHING -->
+
+<script>
+
+(function() {
+
+  const n = document.getElementById('lang-no');
+  const e = document.getElementById('lang-en');
+
+  const rn = document.getElementById('research-no');
+  const re = document.getElementById('research-en');
+
+  function set(a, b, flag, cl) {
+
+    document.body.classList.toggle(cl, flag);
+
+    a.classList.toggle('active', !flag);
+    b.classList.toggle('active', flag);
+
+    a.setAttribute('aria-pressed', String(!flag));
+    b.setAttribute('aria-pressed', String(flag));
+
+  }
+
+  n.addEventListener('click', function() {
+    set(n, e, false, 'english');
+    document.documentElement.lang = 'no';
+  });
+
+  e.addEventListener('click', function() {
+    set(n, e, true, 'english');
+    document.documentElement.lang = 'en';
+  });
+
+  re.addEventListener('click', function() {
+    set(re, rn, false, 'research-norwegian');
+  });
+
+  rn.addEventListener('click', function() {
+    set(re, rn, true, 'research-norwegian');
+  });
+
+  set(n, e, false, 'english');
+  set(re, rn, false, 'research-norwegian');
+
+})();
+
+</script>
+
+
+<!-- EXTERNAL LINKS OPEN IN NEW TABS -->
+
+<script>
+
+document.querySelectorAll('a[href]').forEach(function(link) {
+
+  const href = link.getAttribute('href');
+
+  if (href && /^https?:\/\//i.test(href)) {
+
+    link.setAttribute('target', '_blank');
+
+    link.setAttribute('rel', 'noopener noreferrer');
+
+  }
+
 });
-</script></body></html>
+
+</script>
+
+</body>
+</html>
