@@ -3,9 +3,9 @@
 
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Os Allmennpraksis | Sjøfartslege og forskning</title>
+<title>Lege Lars E. A. Haugom | Os Allmennpraksis</title>
 
 <style>
 
@@ -79,13 +79,13 @@ a {
 }
 
 .links a {
-  text-decoration: none;
   font-size: 13px;
+  text-decoration: none;
   font-weight: 700;
 }
 
 .lang-buttons {
-  display: flex;
+  display: inline-flex;
   gap: 4px;
   background: #eaf0fa;
   padding: 4px;
@@ -115,7 +115,7 @@ h1, h2 {
 }
 
 h1 {
-  font-size: clamp(43px, 6vw, 78px);
+  font-size: clamp(42px, 6vw, 75px);
   margin: 18px 0;
 }
 
@@ -191,7 +191,7 @@ h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
   margin-top: 30px;
 }
@@ -243,104 +243,7 @@ h2 {
   color: #c4d8f4;
 }
 
-.profile {
-  display: grid;
-  grid-template-columns: 180px 1fr;
-  gap: 26px;
-  align-items: center;
-  max-width: 740px;
-  border: 1px solid #ffffff55;
-  padding: 22px;
-  margin: 35px 0;
-}
-
-.profile img {
-  width: 100%;
-  height: 230px;
-  object-fit: cover;
-  object-position: center 25%;
-}
-
-.profile-links,
-.portfolio {
-  display: flex;
-  gap: 12px 19px;
-  flex-wrap: wrap;
-}
-
-.pub {
-  display: block;
-  border-top: 1px solid #ffffff55;
-  padding: 13px 0;
-  text-decoration: none;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-}
-
-.gallery img {
-  width: 100%;
-  height: 390px;
-  object-fit: cover;
-}
-
-.gallery figure {
-  margin: 0;
-}
-
-.gallery figcaption {
-  font-size: 13px;
-  color: #52627d;
-}
-
-.footer {
-  background: var(--deep);
-  color: #e5edfa;
-  padding: 35px 0;
-}
-
-.footer a {
-  color: white;
-}
-
-.footer p {
-  font-size: 13px;
-}
-
-/* LANGUAGE SWITCHING */
-
-.en {
-  display: none;
-}
-
-body.english .no {
-  display: none;
-}
-
-body.english .en {
-  display: revert;
-}
-
-#research .en {
-  display: block;
-}
-
-#research .no {
-  display: none;
-}
-
-body.research-norwegian #research .en {
-  display: none;
-}
-
-body.research-norwegian #research .no {
-  display: block;
-}
-
-/* PHD TIMELINE */
+/* RESEARCH TIMELINE */
 
 .phd-intro {
   max-width: 830px;
@@ -361,7 +264,7 @@ body.research-norwegian #research .no {
   position: relative;
 }
 
-.phd-timeline::before {
+.phd-timeline:before {
   content: "";
   position: absolute;
   top: 10px;
@@ -406,7 +309,7 @@ body.research-norwegian #research .no {
   margin-top: 8px;
 }
 
-/* PHD STUDY CARDS */
+/* STUDY CARDS */
 
 .phd-cards {
   display: grid;
@@ -475,6 +378,136 @@ body.research-norwegian #research .no {
   padding-top: 16px;
 }
 
+/* NEW: INSTITUTIONAL AFFILIATION */
+
+.academic-info {
+  border: 1px solid #7494c4;
+  background: #ffffff0b;
+  padding: 25px;
+  margin: 36px 0;
+}
+
+.academic-info h3 {
+  font: normal 26px Georgia, serif;
+  margin: 0 0 12px;
+}
+
+.academic-info p {
+  margin: 0 0 14px;
+}
+
+.academic-info ul {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.academic-info li {
+  margin: 9px 0;
+}
+
+/* RESEARCH PROFILE */
+
+.profile {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 26px;
+  align-items: center;
+  max-width: 740px;
+  border: 1px solid #ffffff55;
+  padding: 22px;
+  margin: 35px 0;
+}
+
+.profile img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.profile-links,
+.portfolio {
+  display: flex;
+  gap: 12px 19px;
+  flex-wrap: wrap;
+}
+
+.pub {
+  display: block;
+  border-top: 1px solid #ffffff55;
+  padding: 13px 0;
+  text-decoration: none;
+}
+
+/* PHOTOGRAPHY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery figcaption {
+  font-size: 13px;
+  color: #52627d;
+}
+
+/* FOOTER */
+
+.footer {
+  background: var(--deep);
+  color: #e5edfa;
+  padding: 35px 0;
+}
+
+.footer a {
+  color: white;
+}
+
+.footer p {
+  font-size: 13px;
+}
+
+/* LANGUAGE SWITCHING */
+
+.en {
+  display: none;
+}
+
+body.english .no {
+  display: none;
+}
+
+body.english .en {
+  display: block;
+}
+
+#research .en {
+  display: block;
+}
+
+#research .no {
+  display: none;
+}
+
+body.research-norwegian #research .en {
+  display: none;
+}
+
+body.research-norwegian #research .no {
+  display: block;
+}
+
 /* MOBILE */
 
 @media (max-width: 780px) {
@@ -482,17 +515,14 @@ body.research-norwegian #research .no {
   .hero-grid,
   .split,
   .profile,
-  .gallery {
-    grid-template-columns: 1fr;
-  }
-
+  .gallery,
   .grid,
   .phd-timeline,
   .phd-cards {
     grid-template-columns: 1fr;
   }
 
-  .phd-timeline::before {
+  .phd-timeline:before {
     display: none;
   }
 
@@ -533,17 +563,12 @@ body.research-norwegian #research .no {
 <!-- NAVIGATION -->
 
 <header class="bar">
-
 <nav class="wrap nav">
 
 <a class="brand" href="#home">
-
-<img
-src="Logo%20Os%20Allmennpraksis%202026.png"
-alt="Os Allmennpraksis logo">
-
+<img src="Logo%20Os%20Allmennpraksis%202026.png"
+     alt="Os Allmennpraksis logo">
 LEGE LARS E. A. HAUGOM
-
 </a>
 
 <div class="links">
@@ -559,7 +584,6 @@ LEGE LARS E. A. HAUGOM
 </a>
 
 <a href="#research">Research</a>
-
 <a href="#photos">Foto</a>
 
 <div class="lang-buttons">
@@ -568,9 +592,7 @@ LEGE LARS E. A. HAUGOM
 </div>
 
 </div>
-
 </nav>
-
 </header>
 
 
@@ -579,7 +601,6 @@ LEGE LARS E. A. HAUGOM
 <main>
 
 <section class="hero" id="home">
-
 <div class="wrap hero-grid">
 
 <div>
@@ -590,9 +611,7 @@ OS ALLMENNPRAKSIS · Etablert i 2001
 
 <div class="no">
 
-<h1>
-Lege Lars E. A. Haugom ved Os Allmennpraksis
-</h1>
+<h1>Lege Lars E. A. Haugom ved Os Allmennpraksis</h1>
 
 <p>
 Os Allmennpraksis i Brugata 36, 5200 Os.
@@ -610,12 +629,10 @@ Ring oss på tlf:
 </strong>
 </p>
 
-<a class="btn" href="#services">
-Se tjenester ↓
-</a>
+<a class="btn" href="#services">Se tjenester ↓</a>
 
 <a class="btn outline"
-href="https://sites.google.com/view/osall/home">
+   href="https://sites.google.com/view/osall/home">
 Bestill time ↗
 </a>
 
@@ -623,9 +640,7 @@ Bestill time ↗
 
 <div class="en">
 
-<h1>
-Dr Lars E. A. Haugom at Os Allmennpraksis
-</h1>
+<h1>Dr Lars E. A. Haugom at Os Allmennpraksis</h1>
 
 <p>
 General practice in Os, seafarer and offshore
@@ -633,12 +648,10 @@ medical certificates, and research into
 Norwegian primary care.
 </p>
 
-<a class="btn" href="#services">
-Explore services ↓
-</a>
+<a class="btn" href="#services">Explore services ↓</a>
 
 <a class="btn outline"
-href="https://sites.google.com/view/osall/home">
+   href="https://sites.google.com/view/osall/home">
 Book an appointment ↗
 </a>
 
@@ -646,19 +659,16 @@ Book an appointment ↗
 
 </div>
 
-<img
-src="Logo%20Os%20Allmennpraksis%202026.png"
-alt="Os Allmennpraksis emblem">
+<img src="Logo%20Os%20Allmennpraksis%202026.png"
+     alt="Os Allmennpraksis emblem">
 
 </div>
-
 </section>
 
 
 <!-- SERVICES -->
 
 <section class="section pale" id="services">
-
 <div class="wrap">
 
 <div class="eyebrow">
@@ -666,9 +676,7 @@ alt="Os Allmennpraksis emblem">
 <span class="en">Healthcare and certificates</span>
 </div>
 
-<h2 class="no">
-Fra fastlegekontor til helseattest
-</h2>
+<h2 class="no">Fra fastlegekontor til helseattest</h2>
 
 <h2 class="en">
 General practice and medical certification
@@ -787,16 +795,13 @@ Bestill time / Book ↗
 </div>
 
 </div>
-
 </div>
-
 </section>
 
 
 <!-- PRACTICAL INFORMATION -->
 
 <section class="section">
-
 <div class="wrap split">
 
 <div>
@@ -855,31 +860,21 @@ Sjøfartsdirektoratet ↗
 </a>
 
 </div>
-
 </div>
-
 </section>
 
 
 <!-- HISTORY -->
 
 <section class="section pale" id="history">
-
 <div class="wrap split">
 
 <div>
 
-<div class="eyebrow">
-2001–2026
-</div>
+<div class="eyebrow">2001–2026</div>
 
-<h2 class="no">
-25 år med Os Allmennpraksis
-</h2>
-
-<h2 class="en">
-25 years of Os Allmennpraksis
-</h2>
+<h2 class="no">25 år med Os Allmennpraksis</h2>
+<h2 class="en">25 years of Os Allmennpraksis</h2>
 
 </div>
 
@@ -914,15 +909,15 @@ i små og store hendingar i livet.
 Founded in 2001, the year Norway introduced
 its regular GP scheme, Os Allmennpraksis
 has served Os and Bjørnafjorden for 25 years,
-emphasising continuity, accessibility and
-professional quality.
+emphasising continuity, accessibility
+and professional quality.
 </p>
 
 <p>
-From a small group practice, it has grown into
-a modern medical centre in Brugata, Osøyro,
-with six GPs, one junior doctor and four
-experienced medical secretaries.
+From a small group practice, it has grown
+into a modern medical centre in Brugata,
+Osøyro, with six GPs, one junior doctor
+and four experienced medical secretaries.
 </p>
 
 <p>
@@ -935,14 +930,12 @@ and important moments.
 </div>
 
 </div>
-
 </section>
 
 
-<!-- PHD RESEARCH -->
+<!-- RESEARCH -->
 
 <section class="section research" id="research">
-
 <div class="wrap">
 
 <div class="eyebrow">
@@ -950,7 +943,7 @@ PhD research · University of Bergen
 </div>
 
 <div class="lang-buttons"
-style="display:inline-flex;margin:15px 0;background:white">
+     style="margin:15px 0;background:white">
 
 <button id="research-en" class="active" type="button">
 English
@@ -965,9 +958,7 @@ Norsk
 
 <div class="en">
 
-<h2>
-When healthcare moves online, what changes?
-</h2>
+<h2>When healthcare moves online, what changes?</h2>
 
 <p class="lead">
 My PhD research investigates urinary tract infections,
@@ -977,7 +968,6 @@ using nationwide registry data.
 </p>
 
 </div>
-
 
 <div class="no">
 
@@ -1003,9 +993,10 @@ Three studies. One evolving healthcare landscape.
 </h3>
 
 <p>
-From trends before the pandemic to the rapid expansion
-of remote consultations, the studies examine antibiotic
-treatment, healthcare use and patient safety.
+From trends before the pandemic to the rapid
+expansion of remote consultations, the studies
+examine antibiotic treatment, healthcare use
+and patient safety.
 </p>
 
 </div>
@@ -1034,9 +1025,7 @@ og pasientsikkerhet.
 
 <div class="timeline-dot"></div>
 
-<div class="timeline-period">
-2006–2015
-</div>
+<div class="timeline-period">2006–2015</div>
 
 <div class="timeline-caption en">
 Before the pandemic
@@ -1046,9 +1035,7 @@ Before the pandemic
 Før pandemien
 </div>
 
-<div class="timeline-tag">
-STUDY 01
-</div>
+<div class="timeline-tag">STUDY 01</div>
 
 </div>
 
@@ -1057,9 +1044,7 @@ STUDY 01
 
 <div class="timeline-dot"></div>
 
-<div class="timeline-period">
-COVID-19
-</div>
+<div class="timeline-period">COVID-19</div>
 
 <div class="timeline-caption en">
 Remote consultations expand
@@ -1069,9 +1054,7 @@ Remote consultations expand
 Økt bruk av digitale konsultasjoner
 </div>
 
-<div class="timeline-tag">
-STUDY 02
-</div>
+<div class="timeline-tag">STUDY 02</div>
 
 </div>
 
@@ -1080,9 +1063,7 @@ STUDY 02
 
 <div class="timeline-dot"></div>
 
-<div class="timeline-period">
-COVID-19 →
-</div>
+<div class="timeline-period">COVID-19 →</div>
 
 <div class="timeline-caption en">
 Subsequent clinical outcomes
@@ -1092,16 +1073,14 @@ Subsequent clinical outcomes
 Påfølgende kliniske utfall
 </div>
 
-<div class="timeline-tag">
-STUDY 03
-</div>
+<div class="timeline-tag">STUDY 03</div>
 
 </div>
 
 </div>
 
 
-<!-- THREE STUDY CARDS -->
+<!-- STUDY CARDS -->
 
 <div class="phd-cards">
 
@@ -1111,7 +1090,6 @@ STUDY 03
 <article class="phd-card">
 
 <div class="phd-number">01</div>
-
 <div class="phd-period">2006–2015</div>
 
 <div class="en">
@@ -1131,7 +1109,8 @@ primary care over ten years.
 
 <p>
 Provides a historical perspective on healthcare use
-and prescribing before remote consultations became widespread.
+and prescribing before remote consultations
+became widespread.
 </p>
 
 </div>
@@ -1170,7 +1149,6 @@ Read publication ↗
 <article class="phd-card">
 
 <div class="phd-number">02</div>
-
 <div class="phd-period">COVID-19</div>
 
 <div class="en">
@@ -1184,12 +1162,14 @@ for acute cystitis
 
 <p>
 Compares antibiotic dispensing and repeat contacts
-after remote and in-person consultations for acute cystitis.
+after remote and in-person consultations
+for acute cystitis.
 </p>
 
 <p>
-Explores how the expansion of remote care was associated
-with treatment patterns and subsequent healthcare use.
+Explores how the expansion of remote care
+was associated with treatment patterns
+and subsequent healthcare use.
 </p>
 
 </div>
@@ -1229,10 +1209,7 @@ Read publication ↗
 <article class="phd-card">
 
 <div class="phd-number">03</div>
-
-<div class="phd-period">
-COVID-19 + FOLLOW-UP
-</div>
+<div class="phd-period">COVID-19 + FOLLOW-UP</div>
 
 <div class="en">
 
@@ -1244,16 +1221,18 @@ following cystitis
 </h4>
 
 <p>
-Examines subsequent pyelonephritis following remote-only
-versus in-person-only cystitis episodes, and hospital
-admission among patients developing pyelonephritis.
+Examines subsequent pyelonephritis following
+remote-only versus in-person-only cystitis episodes,
+and hospital admission among patients
+developing pyelonephritis.
 </p>
 
 <p>
 Adjusted analyses showed no evidence of increased
 pyelonephritis risk. For hospital admission,
 the estimate was attenuated after adjustment,
-but a clinically meaningful difference could not be excluded.
+but a clinically meaningful difference
+could not be excluded.
 </p>
 
 </div>
@@ -1268,8 +1247,8 @@ etter blærekatarr
 </h4>
 
 <p>
-Undersøker påfølgende nyrebekkenbetennelse
-etter episoder med kun digitale versus kun fysiske
+Undersøker påfølgende nyrebekkenbetennelse etter
+episoder med kun digitale versus kun fysiske
 konsultasjoner, samt innleggelse blant dem
 som utviklet nyrebekkenbetennelse.
 </p>
@@ -1277,8 +1256,8 @@ som utviklet nyrebekkenbetennelse.
 <p>
 Justerte analyser ga ikke holdepunkter for økt risiko
 for nyrebekkenbetennelse. For innleggelse ble estimatet
-svekket etter justering, men en klinisk relevant forskjell
-kunne ikke utelukkes.
+svekket etter justering, men en klinisk relevant
+forskjell kunne ikke utelukkes.
 </p>
 
 </div>
@@ -1296,7 +1275,7 @@ Revidert forskningsmanuskript
 </div>
 
 
-<!-- RESEARCH DISCLAIMER -->
+<!-- DISCLAIMER -->
 
 <p style="font-size:13px" class="en">
 Observational findings do not establish causation.
@@ -1309,13 +1288,99 @@ Studie III bygger på revidert avhandlingsmanuskript.
 </p>
 
 
+<!-- NEW: INSTITUTION AND SUPERVISORS -->
+
+<div class="academic-info">
+
+<div class="en">
+
+<h3>Institutional affiliation</h3>
+
+<p>
+Section for General Practice<br>
+Department of Global Public Health and Primary Care<br>
+Faculty of Medicine<br>
+<strong>University of Bergen, Norway</strong>
+</p>
+
+<h3>Supervisors</h3>
+
+<ul>
+
+<li>
+<strong>Knut Eirik Ringheim Eliassen</strong>,
+Associate Professor · Main supervisor
+</li>
+
+<li>
+<strong>Knut Erik Emberland</strong>,
+Associate Professor · Co-supervisor
+</li>
+
+<li>
+<strong>Ingrid Keilegavlen Rebnord</strong>,
+Associate Professor · Co-supervisor
+</li>
+
+</ul>
+
+<p style="font-size:13px">
+All supervisors are affiliated with the Department
+of Global Public Health and Primary Care,
+University of Bergen, Norway.
+</p>
+
+</div>
+
+
+<div class="no">
+
+<h3>Institusjonell tilknytning</h3>
+
+<p>
+Seksjon for allmennmedisin<br>
+Institutt for global helse og samfunnsmedisin<br>
+Det medisinske fakultet<br>
+<strong>Universitetet i Bergen</strong>
+</p>
+
+<h3>Veiledere</h3>
+
+<ul>
+
+<li>
+<strong>Knut Eirik Ringheim Eliassen</strong>,
+førsteamanuensis · Hovedveileder
+</li>
+
+<li>
+<strong>Knut Erik Emberland</strong>,
+førsteamanuensis · Medveileder
+</li>
+
+<li>
+<strong>Ingrid Keilegavlen Rebnord</strong>,
+førsteamanuensis · Medveileder
+</li>
+
+</ul>
+
+<p style="font-size:13px">
+Alle veilederne er tilknyttet Institutt for global
+helse og samfunnsmedisin ved Universitetet i Bergen.
+</p>
+
+</div>
+
+</div>
+
+
 <!-- RESEARCH PROFILE -->
 
 <div class="profile">
 
-<img
-src="unnamed22.jpg"
-alt="Black-and-white portrait in a medical consultation room">
+<img src="unnamed22.jpg"
+     alt="Black-and-white portrait in a medical consultation room">
 
 <div>
 
@@ -1348,7 +1413,6 @@ ORCID ↗
 </div>
 
 </div>
-
 </div>
 
 
@@ -1367,27 +1431,20 @@ for acute cystitis
 </a>
 
 </div>
-
 </section>
 
 
 <!-- PHOTOGRAPHY -->
 
 <section class="section" id="photos">
-
 <div class="wrap">
 
 <div class="eyebrow">
 Photography · @dr.haugom
 </div>
 
-<h2 class="no">
-Et annet blikk på verden
-</h2>
-
-<h2 class="en">
-Another way of seeing
-</h2>
+<h2 class="no">Et annet blikk på verden</h2>
+<h2 class="en">Another way of seeing</h2>
 
 <p class="lead no">
 Ved siden av medisinen og forskningen fotograferer
@@ -1403,9 +1460,8 @@ landscapes, light and moments.
 
 <figure>
 
-<img
-src="Globen_Stolmen_2019_upscaled_3650px.jpg"
-alt="Skulptur mot solnedgang ved Stolmen">
+<img src="Globen_Stolmen_2019_upscaled_3650px.jpg"
+     alt="Skulptur mot solnedgang ved Stolmen">
 
 <figcaption>
 Globen · Stolmen · 2019
@@ -1413,12 +1469,10 @@ Globen · Stolmen · 2019
 
 </figure>
 
-
 <figure>
 
-<img
-src="M%C3%A5ne%20resized.jpg"
-alt="Månen mot mørk himmel">
+<img src="M%C3%A5ne%20resized.jpg"
+     alt="Månen mot mørk himmel">
 
 <figcaption>
 The Moon / Månen
@@ -1428,13 +1482,11 @@ The Moon / Månen
 
 </div>
 
-
 <p>
 <a href="https://www.instagram.com/dr.haugom/">
 Instagram @dr.haugom ↗
 </a>
 </p>
-
 
 <strong class="no">
 Flere foto- og videoporteføljer
@@ -1443,7 +1495,6 @@ Flere foto- og videoporteføljer
 <strong class="en">
 More photo and video portfolios
 </strong>
-
 
 <div class="portfolio">
 
@@ -1482,7 +1533,6 @@ Vimeo ↗
 </div>
 
 </div>
-
 </section>
 
 </main>
@@ -1491,7 +1541,6 @@ Vimeo ↗
 <!-- FOOTER -->
 
 <footer class="footer">
-
 <div class="wrap">
 
 <strong>
@@ -1517,7 +1566,6 @@ Photography
 </p>
 
 </div>
-
 </footer>
 
 
@@ -1566,28 +1614,18 @@ Photography
   set(n, e, false, 'english');
   set(re, rn, false, 'research-norwegian');
 
+  document.querySelectorAll('a[href]').forEach(function(link) {
+
+    const href = link.getAttribute('href');
+
+    if (href && /^https?:\/\//i.test(href)) {
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+    }
+
+  });
+
 })();
-
-</script>
-
-
-<!-- EXTERNAL LINKS OPEN IN NEW TABS -->
-
-<script>
-
-document.querySelectorAll('a[href]').forEach(function(link) {
-
-  const href = link.getAttribute('href');
-
-  if (href && /^https?:\/\//i.test(href)) {
-
-    link.setAttribute('target', '_blank');
-
-    link.setAttribute('rel', 'noopener noreferrer');
-
-  }
-
-});
 
 </script>
 
