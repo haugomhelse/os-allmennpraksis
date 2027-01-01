@@ -2,20 +2,17 @@
 <html lang="no">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Lege Lars E. A. Haugom | Sjøfartslegen i Os</title>
 
 <meta name="description"
-content="Lars Emil Aga Haugom, spesialist i allmennmedisin, sjøfartslege og petroleumslege ved Os Allmennpraksis. Helseattester, forskning og fotografi.">
+content="Lars Emil Aga Haugom, spesialist i allmennmedisin, sjøfartslege, petroleumslege og ph.d.-kandidat ved Universitetet i Bergen.">
 
 <style>
 
-/* =====================================
-   COLORS AND GENERAL LAYOUT
-===================================== */
+/* GENERAL */
 
 :root {
   --blue: #082866;
@@ -38,7 +35,6 @@ body {
   margin: 0;
   font: 16px/1.65 Arial, sans-serif;
   color: var(--ink);
-  background: white;
 }
 
 .wrap {
@@ -71,10 +67,6 @@ h2 {
   margin: 10px 0 22px;
 }
 
-h3 {
-  line-height: 1.3;
-}
-
 .eyebrow {
   font-size: 12px;
   font-weight: 800;
@@ -96,9 +88,7 @@ h3 {
   max-width: 820px;
 }
 
-/* =====================================
-   NAVIGATION
-===================================== */
+/* NAVIGATION */
 
 .bar {
   background: white;
@@ -174,9 +164,7 @@ h3 {
   color: white;
 }
 
-/* =====================================
-   HERO
-===================================== */
+/* HERO */
 
 .hero {
   background: linear-gradient(120deg, #061a47, #0d397d);
@@ -223,9 +211,7 @@ h3 {
   color: white;
 }
 
-/* =====================================
-   SERVICE CARDS
-===================================== */
+/* SERVICE CARDS */
 
 .grid {
   display: grid;
@@ -267,12 +253,38 @@ h3 {
 
 /* OFFICIAL LOGOS */
 
-.authority-logo {
+.authority-logo-box {
   width: 100%;
-  height: 78px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.authority-logo {
+  display: block;
   object-fit: contain;
   object-position: left center;
-  margin-bottom: 20px;
+}
+
+/* Sjøfartsdirektoratet */
+
+.maritime-logo {
+  width: 100%;
+  max-width: 350px;
+  height: 78px;
+}
+
+/* Helsedirektoratet: optical size adjustment */
+
+.health-logo {
+  width: 100%;
+  max-width: 350px;
+  height: 78px;
+  transform: scale(1.45);
+  transform-origin: left center;
 }
 
 .authority-note {
@@ -281,9 +293,7 @@ h3 {
   margin-top: 14px;
 }
 
-/* =====================================
-   PRACTICAL INFORMATION
-===================================== */
+/* PRACTICAL INFORMATION */
 
 .split {
   display: grid;
@@ -297,13 +307,7 @@ h3 {
   padding: 18px 22px;
 }
 
-/* =====================================
-   PROFILE
-===================================== */
-
-.profile-section {
-  background: white;
-}
+/* PROFILE */
 
 .profile {
   display: grid;
@@ -381,9 +385,7 @@ h3 {
   margin-top: 12px;
 }
 
-/* =====================================
-   RESEARCH
-===================================== */
+/* RESEARCH */
 
 .research {
   background: var(--blue);
@@ -551,9 +553,7 @@ h3 {
   text-decoration: none;
 }
 
-/* =====================================
-   PHOTOGRAPHY
-===================================== */
+/* PHOTOGRAPHY */
 
 .gallery {
   display: grid;
@@ -583,9 +583,7 @@ h3 {
   margin-top: 15px;
 }
 
-/* =====================================
-   FOOTER
-===================================== */
+/* FOOTER */
 
 .footer {
   background: var(--deep);
@@ -601,9 +599,7 @@ h3 {
   font-size: 13px;
 }
 
-/* =====================================
-   LANGUAGE SWITCHING
-===================================== */
+/* LANGUAGE SWITCHING */
 
 .en {
   display: none;
@@ -635,9 +631,7 @@ body.research-norwegian #research .no {
   display: block;
 }
 
-/* =====================================
-   MOBILE
-===================================== */
+/* MOBILE */
 
 @media (max-width: 780px) {
 
@@ -681,8 +675,13 @@ body.research-norwegian #research .no {
     min-height: 0;
   }
 
-  .authority-logo {
-    height: 65px;
+  .authority-logo-box {
+    height: 80px;
+  }
+
+  .maritime-logo,
+  .health-logo {
+    max-width: 290px;
   }
 
   .brand {
@@ -702,9 +701,7 @@ body.research-norwegian #research .no {
 
 <body>
 
-<!-- =====================================
-     NAVIGATION
-===================================== -->
+<!-- NAVIGATION -->
 
 <header class="bar">
 
@@ -759,9 +756,7 @@ EN
 
 <main>
 
-<!-- =====================================
-     HERO
-===================================== -->
+<!-- HERO -->
 
 <section class="hero" id="home">
 
@@ -780,7 +775,9 @@ OS ALLMENNPRAKSIS · SJØFARTSLEGEN I OS
 <p>
 Fastlege og spesialist i allmennmedisin,
 sjøfartslege og petroleumslege.
-Helseattester og forskning i norsk allmennmedisin.
+Ph.d.-kandidat ved Fagområde for allmennmedisin,
+Institutt for global helse og samfunnsmedisin
+ved Det medisinske fakultet, Universitetet i Bergen.
 </p>
 
 <p>
@@ -810,8 +807,9 @@ Bestill time ↗
 <p>
 Specialist in general practice,
 seafarer medical examiner and offshore physician.
-Medical certificates and research
-in Norwegian primary care.
+PhD candidate in General Practice,
+Department of Global Public Health and Primary Care,
+Faculty of Medicine, University of Bergen.
 </p>
 
 <a class="btn" href="#services">
@@ -835,9 +833,7 @@ alt="Os Allmennpraksis emblem">
 
 </section>
 
-<!-- =====================================
-     HEALTH CERTIFICATES
-===================================== -->
+<!-- HEALTH CERTIFICATES -->
 
 <section class="section pale" id="services">
 
@@ -873,10 +869,14 @@ at Os Allmennpraksis.
 
 <article class="card">
 
+<div class="authority-logo-box">
+
 <img
-class="authority-logo"
+class="authority-logo maritime-logo"
 src="logo_300dpi%20(1).png"
 alt="Sjøfartsdirektoratet">
+
+</div>
 
 <h3 class="no">
 Sjømannsattest inkl. los
@@ -906,8 +906,7 @@ Egenerklæring / Declaration ↗
 </a>
 
 <p class="authority-note no">
-Helseundersøkelse etter gjeldende krav
-for sjøfolk.
+Helseundersøkelse etter gjeldende krav for sjøfolk.
 </p>
 
 <p class="authority-note en">
@@ -921,10 +920,14 @@ seafarer requirements.
 
 <article class="card">
 
+<div class="authority-logo-box">
+
 <img
-class="authority-logo"
+class="authority-logo health-logo"
 src="HDIR-logo-some.png.jpg"
 alt="Helsedirektoratet">
+
+</div>
 
 <h3 class="no">
 Petroleum / offshore helseattest
@@ -969,13 +972,8 @@ offshore petroleum requirements.
 
 <article class="card">
 
-<h3 class="no">
-Førerkortattest
-</h3>
-
-<h3 class="en">
-Driving licence medical
-</h3>
+<h3 class="no">Førerkortattest</h3>
+<h3 class="en">Driving licence medical</h3>
 
 <p class="no">
 Helseundersøkelse i forbindelse med førerkort.
@@ -1003,8 +1001,7 @@ Egenerklæring / Declaration ↗
 <h3>TT-kort</h3>
 
 <p class="no">
-Legeopplysninger ved søknad om
-tilrettelagt transport.
+Legeopplysninger ved søknad om tilrettelagt transport.
 </p>
 
 <p class="en">
@@ -1025,13 +1022,8 @@ Søknad / Application ↗
 
 <article class="card">
 
-<h3 class="no">
-Timebestilling
-</h3>
-
-<h3 class="en">
-Appointments
-</h3>
+<h3 class="no">Timebestilling</h3>
+<h3 class="en">Appointments</h3>
 
 <p class="no">
 Bestill time ved Os Allmennpraksis.
@@ -1089,9 +1081,7 @@ markedsfører denne legepraksisen.
 
 </section>
 
-<!-- =====================================
-     PRACTICAL INFORMATION
-===================================== -->
+<!-- PRACTICAL INFORMATION -->
 
 <section class="section">
 
@@ -1099,53 +1089,31 @@ markedsfører denne legepraksisen.
 
 <div>
 
-<h2 class="no">
-Før du møter
-</h2>
-
-<h2 class="en">
-Before your appointment
-</h2>
+<h2 class="no">Før du møter</h2>
+<h2 class="en">Before your appointment</h2>
 
 <ul class="no">
-
 <li>Ta med gyldig legitimasjon.</li>
-
 <li>Ta med briller, og ta ut kontaktlinser før undersøkelse av syn uten korreksjon.</li>
-
 <li>Audiometri gjennomføres før sjømanns- og offshore-attest.</li>
-
 <li>Fyll ut egenerklæringen, men signer først i legens påsyn.</li>
-
 <li>Ta med tidligere helseerklæring og relevante legeopplysninger.</li>
-
 </ul>
 
 <ul class="en">
-
 <li>Bring valid photo identification.</li>
-
 <li>Bring glasses and remove contact lenses before uncorrected vision testing.</li>
-
 <li>Complete audiometry before seafarer and offshore examinations.</li>
-
 <li>Complete the declaration but sign it in the doctor's presence.</li>
-
 <li>Bring previous certificates and relevant medical documentation.</li>
-
 </ul>
 
 </div>
 
 <div class="notice">
 
-<h3 class="no">
-Her finner du oss
-</h3>
-
-<h3 class="en">
-Find us
-</h3>
+<h3 class="no">Her finner du oss</h3>
+<h3 class="en">Find us</h3>
 
 <p>
 <strong>Os Allmennpraksis</strong><br>
@@ -1167,14 +1135,11 @@ Annen parkering ved Os rådhus eller Giskavollen.
 
 <p class="en">
 Accessible parking at the entrance.
-Other parking is available at Os town hall
-or Giskavollen.
+Other parking is available at Os town hall or Giskavollen.
 </p>
 
 <p>
-<a href="tel:+4756570120">
-56 57 01 20
-</a>
+<a href="tel:+4756570120">56 57 01 20</a>
 </p>
 
 </div>
@@ -1183,11 +1148,9 @@ or Giskavollen.
 
 </section>
 
-<!-- =====================================
-     PERSONAL PROFILE
-===================================== -->
+<!-- PERSONAL PROFILE -->
 
-<section class="section profile-section" id="profile">
+<section class="section" id="profile">
 
 <div class="wrap">
 
@@ -1195,25 +1158,18 @@ or Giskavollen.
 SJØFARTSLEGEN I OS · ABOUT THE PHYSICIAN
 </div>
 
-<h2 class="no">
-Om legen
-</h2>
-
-<h2 class="en">
-About the physician
-</h2>
+<h2 class="no">Om legen</h2>
+<h2 class="en">About the physician</h2>
 
 <div class="profile">
 
 <img
 src="unnamed22.jpg"
-alt="Lars Emil Aga Haugom ved legekontoret">
+alt="Portrett ved legekontoret">
 
 <div>
 
-<h3>
-Lars Emil Aga Haugom
-</h3>
+<h3>Lars Emil Aga Haugom</h3>
 
 <p class="profile-subtitle no">
 Sjøfartslegen i Os · Spesialist i allmennmedisin ·
@@ -1222,8 +1178,7 @@ Sjøfartslege og petroleumslege
 
 <p class="profile-subtitle en">
 Seafarer medical examiner in Os ·
-Specialist in general practice ·
-Offshore physician
+Specialist in general practice · Offshore physician
 </p>
 
 <p class="no">
@@ -1244,8 +1199,6 @@ antibiotic use and remote consultations
 in Norwegian primary care.
 </p>
 
-<!-- RATINGS -->
-
 <div class="ratings">
 
 <div class="rating-card">
@@ -1260,8 +1213,7 @@ in Norwegian primary care.
 9 published patient reviews.
 </p>
 
-<a
-href="https://www.legelisten.no/leger/18086-lars-emil-aga-haugom">
+<a href="https://www.legelisten.no/leger/18086-lars-emil-aga-haugom">
 <span class="no">Se vurderinger ↗</span>
 <span class="en">Read reviews ↗</span>
 </a>
@@ -1273,17 +1225,14 @@ href="https://www.legelisten.no/leger/18086-lars-emil-aga-haugom">
 <h4>Google</h4>
 
 <p class="no">
-Se anmeldelser og oppdatert samlet vurdering
-på Google.
+Se anmeldelser og oppdatert samlet vurdering på Google.
 </p>
 
 <p class="en">
-See reviews and the current overall rating
-on Google.
+See reviews and the current overall rating on Google.
 </p>
 
-<a
-href="https://share.google/PVBIF5VywJ9ComYVh">
+<a href="https://share.google/PVBIF5VywJ9ComYVh">
 <span class="no">Åpne Google-profil ↗</span>
 <span class="en">Open Google profile ↗</span>
 </a>
@@ -1302,22 +1251,17 @@ Reviews are published by independent third-party services.
 Review counts and average ratings may change.
 </p>
 
-<!-- PROFESSIONAL LINKS -->
-
 <div class="profile-links">
 
-<a
-href="https://www.researchgate.net/profile/Lars-Haugom">
+<a href="https://www.researchgate.net/profile/Lars-Haugom">
 ResearchGate ↗
 </a>
 
-<a
-href="https://www.linkedin.com/in/lars-emil-aga-haugom-12350b45/">
+<a href="https://www.linkedin.com/in/lars-emil-aga-haugom-12350b45/">
 LinkedIn ↗
 </a>
 
-<a
-href="https://orcid.org/0000-0001-7609-1082">
+<a href="https://orcid.org/0000-0001-7609-1082">
 ORCID ↗
 </a>
 
@@ -1331,9 +1275,7 @@ ORCID ↗
 
 </section>
 
-<!-- =====================================
-     RESEARCH
-===================================== -->
+<!-- RESEARCH -->
 
 <section class="section research" id="research">
 
@@ -1346,22 +1288,15 @@ PhD research · University of Bergen
 <div class="lang-buttons"
 style="margin:15px 0;background:white">
 
-<button
-id="research-en"
-class="active"
-type="button">
+<button id="research-en" class="active" type="button">
 English
 </button>
 
-<button
-id="research-no"
-type="button">
+<button id="research-no" type="button">
 Norsk
 </button>
 
 </div>
-
-<!-- INTRODUCTION -->
 
 <div class="en">
 
@@ -1381,8 +1316,7 @@ using nationwide registry data.
 <div class="no">
 
 <h2>
-Når legekonsultasjonen blir digital,
-hva endrer seg?
+Når legekonsultasjonen blir digital, hva endrer seg?
 </h2>
 
 <p class="lead">
@@ -1430,10 +1364,7 @@ og pasientsikkerhet.
 <div class="timeline-point">
 
 <div class="timeline-dot"></div>
-
-<div class="timeline-period">
-2006–2015
-</div>
+<div class="timeline-period">2006–2015</div>
 
 <div class="timeline-caption en">
 Before the pandemic
@@ -1443,19 +1374,14 @@ Before the pandemic
 Før pandemien
 </div>
 
-<div class="timeline-tag">
-STUDY 01
-</div>
+<div class="timeline-tag">STUDY 01</div>
 
 </div>
 
 <div class="timeline-point">
 
 <div class="timeline-dot"></div>
-
-<div class="timeline-period">
-COVID-19
-</div>
+<div class="timeline-period">COVID-19</div>
 
 <div class="timeline-caption en">
 Remote consultations expand
@@ -1465,19 +1391,14 @@ Remote consultations expand
 Økt bruk av digitale konsultasjoner
 </div>
 
-<div class="timeline-tag">
-STUDY 02
-</div>
+<div class="timeline-tag">STUDY 02</div>
 
 </div>
 
 <div class="timeline-point">
 
 <div class="timeline-dot"></div>
-
-<div class="timeline-period">
-COVID-19 →
-</div>
+<div class="timeline-period">COVID-19 →</div>
 
 <div class="timeline-caption en">
 Subsequent clinical outcomes
@@ -1487,9 +1408,7 @@ Subsequent clinical outcomes
 Påfølgende kliniske utfall
 </div>
 
-<div class="timeline-tag">
-STUDY 03
-</div>
+<div class="timeline-tag">STUDY 03</div>
 
 </div>
 
@@ -1503,19 +1422,12 @@ STUDY 03
 
 <article class="phd-card">
 
-<div class="phd-number">
-01
-</div>
-
-<div class="phd-period">
-2006–2015
-</div>
+<div class="phd-number">01</div>
+<div class="phd-period">2006–2015</div>
 
 <div class="en">
 
-<h3>
-Before the pandemic
-</h3>
+<h3>Before the pandemic</h3>
 
 <h4>
 Consultations and antibiotic treatment
@@ -1538,9 +1450,7 @@ became widespread.
 
 <div class="no">
 
-<h3>
-Før pandemien
-</h3>
+<h3>Før pandemien</h3>
 
 <h4>
 Konsultasjoner og antibiotikabehandling
@@ -1570,19 +1480,12 @@ Read publication ↗
 
 <article class="phd-card">
 
-<div class="phd-number">
-02
-</div>
-
-<div class="phd-period">
-COVID-19
-</div>
+<div class="phd-number">02</div>
+<div class="phd-period">COVID-19</div>
 
 <div class="en">
 
-<h3>
-The digital shift
-</h3>
+<h3>The digital shift</h3>
 
 <h4>
 Remote versus in-person consultations
@@ -1605,9 +1508,7 @@ and subsequent healthcare use.
 
 <div class="no">
 
-<h3>
-Den digitale omstillingen
-</h3>
+<h3>Den digitale omstillingen</h3>
 
 <h4>
 Digitale versus fysiske konsultasjoner
@@ -1638,19 +1539,12 @@ Read publication ↗
 
 <article class="phd-card">
 
-<div class="phd-number">
-03
-</div>
-
-<div class="phd-period">
-COVID-19 + FOLLOW-UP
-</div>
+<div class="phd-number">03</div>
+<div class="phd-period">COVID-19 + FOLLOW-UP</div>
 
 <div class="en">
 
-<h3>
-Patient safety
-</h3>
+<h3>Patient safety</h3>
 
 <h4>
 Pyelonephritis and hospital admission
@@ -1664,19 +1558,11 @@ and hospital admission among patients
 developing pyelonephritis.
 </p>
 
-<p>
-Adjusted analyses did not indicate an increased
-risk of subsequent pyelonephritis.
-The hospital-admission findings remained uncertain.
-</p>
-
 </div>
 
 <div class="no">
 
-<h3>
-Pasientsikkerhet
-</h3>
+<h3>Pasientsikkerhet</h3>
 
 <h4>
 Nyrebekkenbetennelse og sykehusinnleggelse
@@ -1711,8 +1597,6 @@ Revidert forskningsmanuskript
 
 </div>
 
-<!-- LIMITATIONS -->
-
 <p class="en" style="font-size:13px">
 Observational findings do not establish causation.
 Study III findings reflect the revised thesis manuscript.
@@ -1729,9 +1613,7 @@ Studie III bygger på revidert avhandlingsmanuskript.
 
 <div class="en">
 
-<h3>
-Institutional affiliation
-</h3>
+<h3>Institutional affiliation</h3>
 
 <p>
 Section for General Practice<br>
@@ -1740,65 +1622,51 @@ Faculty of Medicine<br>
 <strong>University of Bergen, Norway</strong>
 </p>
 
-<h3>
-Supervisors
-</h3>
+<h3>Supervisors</h3>
 
 <ul>
-
 <li>
 <strong>Knut Eirik Ringheim Eliassen</strong>,
 Associate Professor · Main supervisor
 </li>
-
 <li>
 <strong>Knut Erik Emberland</strong>,
 Associate Professor · Co-supervisor
 </li>
-
 <li>
 <strong>Ingrid Keilegavlen Rebnord</strong>,
 Associate Professor · Co-supervisor
 </li>
-
 </ul>
 
 </div>
 
 <div class="no">
 
-<h3>
-Institusjonell tilknytning
-</h3>
+<h3>Institusjonell tilknytning</h3>
 
 <p>
-Seksjon for allmennmedisin<br>
+Fagområde for allmennmedisin<br>
 Institutt for global helse og samfunnsmedisin<br>
 Det medisinske fakultet<br>
 <strong>Universitetet i Bergen</strong>
 </p>
 
-<h3>
-Veiledere
-</h3>
+<h3>Veiledere</h3>
 
 <ul>
-
 <li>
 <strong>Knut Eirik Ringheim Eliassen</strong>,
 førsteamanuensis · Hovedveileder
 </li>
-
 <li>
 <strong>Knut Erik Emberland</strong>,
 førsteamanuensis · Medveileder
 </li>
-
 <li>
 <strong>Ingrid Keilegavlen Rebnord</strong>,
 førsteamanuensis · Medveileder
 </li>
-
 </ul>
 
 </div>
@@ -1824,9 +1692,7 @@ for acute cystitis
 
 </section>
 
-<!-- =====================================
-     PHOTOGRAPHY
-===================================== -->
+<!-- PHOTOGRAPHY -->
 
 <section class="section" id="photos">
 
@@ -1836,13 +1702,8 @@ for acute cystitis
 PHOTOGRAPHY · @DR.HAUGOM
 </div>
 
-<h2 class="no">
-Et annet blikk på verden
-</h2>
-
-<h2 class="en">
-Another way of seeing
-</h2>
+<h2 class="no">Et annet blikk på verden</h2>
+<h2 class="en">Another way of seeing</h2>
 
 <p class="lead no">
 Ved siden av medisinen og forskningen fotograferer
@@ -1938,9 +1799,7 @@ Vimeo ↗
 
 </main>
 
-<!-- =====================================
-     FOOTER
-===================================== -->
+<!-- FOOTER -->
 
 <footer class="footer">
 
@@ -1952,9 +1811,7 @@ Lege Lars E. A. Haugom · Os Allmennpraksis
 
 <p>
 Brugata 36 · 5200 Os ·
-<a href="tel:+4756570120">
-56 57 01 20
-</a>
+<a href="tel:+4756570120">56 57 01 20</a>
 </p>
 
 <p>
@@ -1981,9 +1838,7 @@ Photography
 
 </footer>
 
-<!-- =====================================
-     JAVASCRIPT
-===================================== -->
+<!-- JAVASCRIPT -->
 
 <script>
 
@@ -2001,8 +1856,6 @@ Photography
   const researchNO =
     document.getElementById('research-no');
 
-  /* MAIN LANGUAGE SWITCH */
-
   function setLanguage(lang) {
 
     const english = lang === 'en';
@@ -2014,15 +1867,8 @@ Photography
 
     document.documentElement.lang = lang;
 
-    noButton.classList.toggle(
-      'active',
-      !english
-    );
-
-    enButton.classList.toggle(
-      'active',
-      english
-    );
+    noButton.classList.toggle('active', !english);
+    enButton.classList.toggle('active', english);
 
     noButton.setAttribute(
       'aria-pressed',
@@ -2036,21 +1882,13 @@ Photography
 
   }
 
-  noButton.addEventListener(
-    'click',
-    function () {
-      setLanguage('no');
-    }
-  );
+  noButton.addEventListener('click', function () {
+    setLanguage('no');
+  });
 
-  enButton.addEventListener(
-    'click',
-    function () {
-      setLanguage('en');
-    }
-  );
-
-  /* RESEARCH LANGUAGE SWITCH */
+  enButton.addEventListener('click', function () {
+    setLanguage('en');
+  });
 
   function setResearchLanguage(lang) {
 
@@ -2061,15 +1899,8 @@ Photography
       norwegian
     );
 
-    researchEN.classList.toggle(
-      'active',
-      !norwegian
-    );
-
-    researchNO.classList.toggle(
-      'active',
-      norwegian
-    );
+    researchEN.classList.toggle('active', !norwegian);
+    researchNO.classList.toggle('active', norwegian);
 
     researchEN.setAttribute(
       'aria-pressed',
@@ -2083,27 +1914,18 @@ Photography
 
   }
 
-  researchEN.addEventListener(
-    'click',
-    function () {
-      setResearchLanguage('en');
-    }
-  );
+  researchEN.addEventListener('click', function () {
+    setResearchLanguage('en');
+  });
 
-  researchNO.addEventListener(
-    'click',
-    function () {
-      setResearchLanguage('no');
-    }
-  );
-
-  /* INITIAL SETTINGS */
+  researchNO.addEventListener('click', function () {
+    setResearchLanguage('no');
+  });
 
   setLanguage('no');
-
   setResearchLanguage('en');
 
-  /* EXTERNAL LINKS OPEN IN NEW TAB */
+  /* External links open in a new tab */
 
   document.querySelectorAll('a[href]').forEach(
     function (link) {
@@ -2112,10 +1934,7 @@ Photography
 
       if (href && /^https?:\/\//i.test(href)) {
 
-        link.setAttribute(
-          'target',
-          '_blank'
-        );
+        link.setAttribute('target', '_blank');
 
         link.setAttribute(
           'rel',
